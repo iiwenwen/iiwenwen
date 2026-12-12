@@ -1,96 +1,23 @@
-<div align="center">
-  <a href="https://blog.syaoran.me">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/header.svg">
-      <img src="./assets/header.svg" width="100%" alt="未选择的路 - 写字与造物">
-    </picture>
-  </a>
-</div>
+做本地优先的小工具，也写文章和诗。
 
-<p align="center">
-  <a href="https://blog.syaoran.me">文字</a>
-  &nbsp;·&nbsp;
-  <a href="https://blog.syaoran.me/memos/">日常</a>
-  &nbsp;·&nbsp;
-  <a href="https://blog.syaoran.me/poetry/">诗歌</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/iiwenwen?tab=repositories">造物</a>
-</p>
+[博客](https://blog.syaoran.me) · [作品](https://blog.syaoran.me/creations/) · [文章](https://blog.syaoran.me/archive/) · [日常](https://blog.syaoran.me/mur/) · [诗歌](https://blog.syaoran.me/poetry/)
 
-<br>
+---
 
-## 一封短笺
+## 项目
 
-你好，欢迎路过。
+| 项目 | 简介 | 技术栈 |
+| :--- | :--- | :--- |
+| **[诗纸](https://poetrydaily.cc/)** · [源码](https://github.com/iiwenwen/poetry) | 本地优先的写诗应用，无账号，保留手稿版本与修改记录。 | `Next.js` `TypeScript` |
+| **[Pawpress 爪印](https://github.com/iiwenwen/pawpress)** · [下载](https://github.com/iiwenwen/pawpress/releases/latest) | 喵喵机 P2 的 macOS 桌面应用与 Rust CLI，支持 BLE / USB 直连热敏打印。 | `Rust` `NSH` `macOS` |
+| **[Zotero Update Metadata](https://github.com/iiwenwen/zotero-update-metadata)** · [下载](https://github.com/iiwenwen/zotero-update-metadata/releases/latest) | Zotero 10 元数据更新插件，支持逐项比对审核、批量更新与撤销。 | `TypeScript` `Zotero` |
+| **[个人博客](https://blog.syaoran.me)** · [源码](https://github.com/iiwenwen/iiwenwen.github.io) | 基于 Astro 的纯静态博客，记录随笔、书影、日常与诗歌。 | `Astro` `Pagefind` |
 
-我写代码，也写那些不适合写进代码里的事。<br>
-写读过的书、看过的电影、偶然落下的雨，<br>
-也写一些尚未抵达的人，和已经走远的时光。
+## 技术栈
 
-我喜欢缓慢但长久的东西：<br>
-一座独立网站，一封多年以后才被读到的信，<br>
-一首没有写完的诗，和一个仍在成为自己的人。
+- **语言与框架**：`Rust`、`TypeScript`、`Next.js`、`Astro`、`Python`
+- **关注方向**：本地优先软件、桌面工具与 CLI、写作与文献工作流
 
-> 不要哀求，学会争取。若能如此，终有所得。
+## 其他
 
-<br>
-
-## 沿途拾得
-
-<table>
-  <tr>
-    <td width="25%" align="center">
-      <a href="https://blog.syaoran.me/categories/article/"><strong>写字</strong></a>
-      <br><sub>把念头留在纸上</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://blog.syaoran.me/memos/"><strong>日常</strong></a>
-      <br><sub>收藏微小的时刻</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://blog.syaoran.me/categories/book/"><strong>书影</strong></a>
-      <br><sub>借别人的故事远行</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://blog.syaoran.me/poetry/"><strong>诗歌</strong></a>
-      <br><sub>替沉默说一点话</sub>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## 我留下的几间小屋
-
-### [syaoran](https://blog.syaoran.me)
-
-我的独立博客。<br>
-这里有文章、日常、书与电影，也有偶尔写下的诗。
-
-### [ToFutureGirlfriend](https://github.com/iiwenwen/ToFutureGirlfriend)
-
-一枚藏在 GitHub 里的时间胶囊。<br>
-写给未来女朋友，也写给那个仍然愿意相信相遇的自己。
-
-### [GitHub Projects](https://github.com/iiwenwen?tab=repositories)
-
-一些用代码搭起来的小东西。<br>
-它们未必宏大，却真实地记录了我曾经好奇、笨拙和认真过。
-
-<br>
-
-## 此刻仍在
-
-- 用 `Astro`、`TypeScript` 和 `CSS` 修建自己的小站
-- 用 `Python` 整理内容，也替生活省下一点力气
-- 学习 AI 与个人知识工具，寻找人与机器相处的新方式
-- 练习写作，练习爱，练习不辜负途经的风景
-
-<br>
-
-<div align="center">
-  <em>愿我们都能走上人迹更少的路，<br>并在多年以后，仍认得当初出发的自己。</em>
-  <br><br>
-  <sub>写于某个寻常夜晚</sub>
-</div>
+- **[ToFutureGirlfriend](https://github.com/iiwenwen/ToFutureGirlfriend)** — 写给未来女朋友的彩蛋仓库。
